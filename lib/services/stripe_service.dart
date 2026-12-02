@@ -80,3 +80,5 @@ class StripeService {
     }
   }
 }
+
+// Internal runtime track checkpoint: 2026-12-02 18:04:42
